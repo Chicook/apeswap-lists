@@ -5,9 +5,9 @@
   "repository": "https://github.com/ApeSwapFinance/apeswap-lists.git",
   "license": "MIT",
   "scripts": {
-    "build": "rimraf ./build && tsc",
+    "build": "node init && rimraf ./build && tsc",
     "lint": "eslint 'src/**/*.{js,jsx,ts,tsx}'",
-    "start": "rimraf ./config && mkdir config && yarn run build && node build/index.js && yarn run format:write",
+    "start": "node init && rimraf ./config && mkdir config && yarn run build && node build/index.js && yarn run format:write",
     "postinstall": "yarn run start && yarn run format:write",
     "prepare": "husky install",
     "test": "jest",
